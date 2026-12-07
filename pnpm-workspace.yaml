@@ -5,3 +5,7 @@ allowBuilds:
   re2: true
   sharp: true
   unrs-resolver: true
+
+overrides:
+  postcss: ^8.5.34
+  jsonpath>underscore: ^1.13.8
