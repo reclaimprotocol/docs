@@ -9,3 +9,11 @@ allowBuilds:
 overrides:
   postcss: ^8.5.34
   jsonpath>underscore: ^1.13.8
+  ws: ^8.23.0
+  image-size: ^2.0.3
+  katex: ^0.18.2
+  glob: ^15.0.3
+  'minimatch@>=7.0.0 <11.0.8': ^11.0.8
+  fumadocs-docgen>zod: ^4.6.7
+  flat-cache>rimraf: ^6.1.5
+  node-gyp: ^13.2.0
