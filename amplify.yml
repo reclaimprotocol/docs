@@ -1,0 +1,20 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        # Pinned so local installs and Amplify resolve the lockfile the same way.
+        # pnpm 11+ refuses packages published less than 24h ago (minimumReleaseAge).
+        - npm install -g pnpm@12.29.0
+        - pnpm install --frozen-lockfile
+    build:
+      commands:
+        - pnpm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - .next/cache/**/*
+      - node_modules/**/*

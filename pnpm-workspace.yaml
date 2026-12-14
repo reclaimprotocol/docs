@@ -15,5 +15,5 @@ overrides:
   glob: ^15.0.3
   'minimatch@>=7.0.0 <11.0.8': ^11.0.8
   fumadocs-docgen>zod: ^4.6.7
-  flat-cache>rimraf: ^6.1.5
+  flat-cache>rimraf: ^6.1.4
   node-gyp: ^13.2.0
